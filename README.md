@@ -3,7 +3,7 @@
 CSCE 642 final project. A prompt-only, LAC-inspired agent on ALFWorld that compares four methods using GPT-5 mini through the TAMU API: Baseline, CVaR, Adaptive, and Full (CVaR + adaptive critic weight). Nothing is trained.
 
 Video: [YouTube URL]
-Code: [GitHub URL]
+Code: https://github.com/QuangChrono/CSCE642-Final
 
 Our code builds on the original LAC implementation (https://github.com/drdh/LAC) and the ALFWorld environment (https://github.com/alfworld/alfworld).
 
